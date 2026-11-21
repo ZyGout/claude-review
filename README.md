@@ -15,7 +15,7 @@ Shared Claude PR reviewer for my repositories, running on my Claude subscription
 - Again whenever someone with write access comments `@claude review` on the PR.
 
 It posts inline comments for real defects (bugs, security, data loss) and one
-summary comment starting with `Claude review:`. Default model: `claude-sonnet-5-5`.
+summary comment starting with `Claude review:`. Default model: `claude-opus-5-5`.
 
 ## Adding a repository
 
