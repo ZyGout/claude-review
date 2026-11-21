@@ -9,7 +9,7 @@ on:
       model:
         description: Claude model that reviews the PR
         type: string
-        default: claude-sonnet-5-5
+        default: claude-opus-5-5
     secrets:
       CLAUDE_CODE_OAUTH_TOKEN:
         required: true
